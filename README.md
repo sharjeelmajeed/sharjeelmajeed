@@ -1,72 +1,80 @@
 <div align="center">
 
-<img width="100%" alt="Sharjeel Majeed - AI Student, Python and Java Developer, Data Analytics" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7DA0&height=210&section=header&text=Sharjeel%20Majeed&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Student%20%7C%20Python%20and%20Java%20Developer%20%7C%20Data%20Analytics&descSize=17&descAlignY=58" />
+<img width="100%" alt="Sharjeel Majeed - AI and Data Analytics, BS Artificial Intelligence, SMIU Karachi" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7DA0&height=210&section=header&text=Sharjeel%20Majeed&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20and%20Data%20Analytics%20%7C%20BS%20Artificial%20Intelligence%2C%20SMIU%20Karachi&descSize=17&descAlignY=58" />
 
-<img alt="Building token-efficient AI coding agents. Turning raw data into clear dashboards. Shipping Java + MySQL desktop apps." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=2C7DA0&center=true&vCenter=true&width=620&height=40&lines=Building+token-efficient+AI+coding+agents;Turning+raw+data+into+clear+dashboards;Shipping+Java+%2B+MySQL+desktop+apps" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sharjeelmajeed)
-[![Email](https://img.shields.io/badge/Email-Say_hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharjeel.majeed.stu@gmail.com)
-[![Repositories](https://img.shields.io/badge/GitHub-Repositories-203A43?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sharjeelmajeed?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sharjeelmajeed-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sharjeelmajeed)
+[![Email](https://img.shields.io/badge/Email-Contact-203A43?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharjeel.majeed.stu@gmail.com)
 
 </div>
 
-## 👋 About me
+## About
 
-I'm a BS Artificial Intelligence student in Karachi, Pakistan. I like building practical software: AI tooling, inventory and automation systems, and dashboards that answer real business questions.
+I am a fifth-semester BS Artificial Intelligence student at Sindh Madressatul Islam University (SMIU), Karachi. I work across applied AI, data analytics and software development, mainly with Python, SQL, Power BI, Streamlit and Java.
 
-- 🔭 **Working on:** AI projects, most recently a token-efficient coding agent
-- 🌱 **Learning:** AI and data science
-- 🤝 **Open to:** collaborating on AI projects
-- 💬 **Ask me about:** Python, Java, SQL and Power BI
+Most recently, I interned in Digital Banking Apps & Payments at Meezan Bank's head office, where I built and deployed an AI dashboard that classifies customer complaints and presented it to department leadership.
 
-## 🚀 Featured projects
+I am interested in collaborating on AI and data projects.
 
-### 🤖 [Token-Efficient Coding Agent](https://github.com/sharjeelmajeed/Token-Efficient-Coding-Agent)
+## Experience
 
-A coding agent designed to spend fewer tokens without giving up control. It has a CLI, a VS Code extension and a read-only pull request reviewer, all running on one FastAPI core.
+### Meezan Bank Limited, Head Office
+**Intern, Digital Banking Apps & Payments** | Aug 2026 – Sep 2026 | Karachi
 
-- Nine token-saving techniques, most of them on by default and each one switchable
-- Human approval before any file edit or command runs
-- Commands run in a Docker sandbox with no network access
+- Built and deployed a Streamlit dashboard that classifies about 1,000 app reviews using zero-shot AI classification, with no labelled training data
+- Added churn-risk and urgency detection, then expanded the dashboard with CSAT KPIs, alerts and a resolution tracker after leadership feedback
+- Prototyped an outbound AI calling assistant with Vapi, Twilio and ElevenLabs
+- Conducted user acceptance testing on a donation portal and documented issues for the technical team
 
-`Python` `FastAPI` `TypeScript` `Docker` `SQLite` · *Team project*
+### Elevvo Pathways
+**Data Analyst Intern** | Aug 2025 – Sep 2025
 
-### 🗳️ [Secure Voting System](https://github.com/sharjeelmajeed/SecureVotingSystem)
+- Cleaned and transformed multi-source datasets with Python and SQL
+- Built interactive Power BI dashboards and presented findings to stakeholders
+- Wrote SQL queries using joins, window functions and CTEs for analysis and reporting
 
-A desktop voting app with voter verification by one-time password, voter management, and an admin panel for results.
+### The Knowledge Inn Coaching Center
+**Mathematics Instructor, Intermediate Level** | Sep 2024 – Mar 2025 | Karachi
 
-`Java` `Swing` `MySQL` `JDBC`
+- Taught calculus, algebra and trigonometry to Pre-Engineering and Computer Science students
+- Supported more than 30 students in building problem-solving skills
 
-### 📦 [Dropshipping Inventory System](https://github.com/sharjeelmajeed/DropshippingInventorySystem)
+## Projects
 
-A desktop app that helps small businesses manage suppliers, products, stock and orders in one place.
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [**Token-Efficient Coding Agent**](https://github.com/sharjeelmajeed/Token-Efficient-Coding-Agent) | Team project. A coding agent with nine switchable token-saving techniques, human approval for edits and commands, and sandboxed execution. | Python, FastAPI, TypeScript, Docker |
+| [**Secure Voting System**](https://github.com/sharjeelmajeed/SecureVotingSystem) | A desktop election platform with CNIC and one-time password checks, SHA-256 hashing, and an admin panel for voters and results. | Java Swing, MySQL |
+| [**Dropshipping Inventory System**](https://github.com/sharjeelmajeed/DropshippingInventorySystem) | A desktop system for managing suppliers, products, stock and orders. | Java Swing, MySQL |
+| [**Data Analytics Internship Projects**](https://github.com/sharjeelmajeed/Elevvo-Data-Analytics-Internship-Tasks) | An Excel sales dashboard, SQL analysis of the Chinook database, and a Power BI retail dashboard. | SQL, Python, Power BI, Excel |
+| **Global Salary Insights Dashboard** | An interactive report on salary trends by role, experience, education and region. | Power BI, DAX, SQL |
+| **E-Commerce Sales Dashboard** | Revenue analysis by region, product category and customer segment. | Power BI, DAX |
 
-`Java` `Swing` `MySQL` `JDBC`
+## Technical skills
 
-### 📊 [Data Analytics Internship: Elevvo Pathways](https://github.com/sharjeelmajeed/Elevvo-Data-Analytics-Internship-Tasks)
+<img alt="Python, Java, C, C#, MySQL, Git, GitHub" src="https://skillicons.dev/icons?i=python,java,c,cs,mysql,git,github" />
 
-Three projects from a two-week internship: an Excel sales dashboard, SQL analysis of the Chinook database, and an interactive Power BI retail dashboard.
+| Area | Skills |
+| --- | --- |
+| **AI and machine learning** | Hugging Face Transformers, zero-shot text classification, KNN, SVM, K-Means |
+| **Programming** | Python, Java, C, C# (basic) |
+| **Data analysis** | SQL, Pandas, NumPy, data cleaning, exploratory data analysis, KPI reporting |
+| **BI and visualization** | Power BI, DAX, Streamlit, Plotly, Excel |
+| **Databases** | MySQL |
+| **Tools** | Git, GitHub, Jupyter Notebook, Google Colab, Google Sheets API |
+| **Mathematics** | Statistics and probability, linear algebra, calculus |
 
-`SQL` `Python` `Power BI` `Excel`
+## Education
 
-## 🛠️ Tech stack
+**BS Artificial Intelligence**, Sindh Madressatul Islam University (SMIU), Karachi  
+Expected graduation: 2028
 
-**Languages, databases and tools**
+## Certifications
 
-<img alt="Python, Java, C, C#, MySQL, SQLite, Git, GitHub, VS Code, Postman" src="https://skillicons.dev/icons?i=python,java,c,cs,mysql,sqlite,git,github,vscode,postman" />
+- **Microsoft Power BI Data Analyst**, Microsoft via Coursera
+- **Databases and SQL for Data Science with Python**, IBM via Coursera
+- **Python for Data Science, AI & Development**, IBM via Coursera
+- **Statistics for Data Science**, Coursera Project Network
 
-**Data and analytics**
+## Contact
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-
-## 📫 Let's connect
-
-Have an AI project in mind, or want to talk code? Message me on [LinkedIn](https://www.linkedin.com/in/sharjeelmajeed) or email [sharjeel.majeed.stu@gmail.com](mailto:sharjeel.majeed.stu@gmail.com).
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7DA0&height=100&section=footer" />
+For collaboration or opportunities, reach me on [LinkedIn](https://www.linkedin.com/in/sharjeelmajeed) or at [sharjeel.majeed.stu@gmail.com](mailto:sharjeel.majeed.stu@gmail.com).
